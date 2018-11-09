@@ -7,7 +7,7 @@
 ```C
 #include <stdio.h>
 
-int main() {
+int main() {      // 組合語言
                   // @a
   int a = 3;      // M=3
 
@@ -22,6 +22,8 @@ int main() {
 ```
 
 ## WHILE 改寫為 goto
+
+原始有 while 迴圈的版本如下：
 
 ```C
 #include <stdio.h>

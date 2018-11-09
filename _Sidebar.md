@@ -9,6 +9,8 @@
     * [HackCPU虛擬機](cpuVm)
     * [中間碼虛擬機](hackVm)
 * [編譯器](compiler)
+    * [高階語言](language)
+    * [BNF語法](grammar)
     * [詞彙掃描](lexer)
     * [語法剖析](parser)
     * [代碼產生](codegen)

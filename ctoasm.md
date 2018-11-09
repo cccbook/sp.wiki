@@ -47,7 +47,7 @@ int main() {
 
 用 if + goto 取代 while 的版本
 
-```
+```C
 #include <stdio.h>
 
 int sum(int n) {

@@ -6,7 +6,13 @@
 * [HackCPU虛擬機](cpuVm)
 * [中間碼虛擬機](hackVm)
 * [編譯器](compiler)
+    * [詞彙掃描](lexer)
+    * [語法剖析](parser)
+    * [代碼產生](codegen)
 * [作業系統](os)
+    * [Thread](thread)
+    * [Process](process)
+    * [排程](schedule)
 
 ## 附錄
 * [專案欣賞](project)

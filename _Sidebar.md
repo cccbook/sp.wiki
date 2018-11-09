@@ -1,6 +1,6 @@
 ## 系統程式
 * [C 語言](C)
-* [使用 goto](goto)
+* [從C到組語](ctoasm)
 * [組合語言](assembly)
 
 

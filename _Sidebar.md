@@ -27,9 +27,10 @@
     * [Shell](shell)
     * [ELF目的檔](elf)
     * [LD連結檔](ld)
-* [C語言](C)
+    * [組合語言](assembly)
+    * [C語言](C)
     * [函數呼叫](call)
-* [專案欣賞](project)
+    * [專案欣賞](project)
 
 
 

@@ -2,7 +2,7 @@
 * [手動做法](hand)
     * [從 C 到組合語言](c2asm)
     * [從組合語言到機器碼](asm2bin)
-* Nand2tetris
+* [Nand2tetris](n2t)
     * [高階語言轉中間碼](n2tCompile)
     * [中間碼轉組合語言](n2tVm2asm)
     * [組合語言轉機器碼](n2tAssemble)

@@ -35,6 +35,6 @@
     * [C語言](C)
     * [函數呼叫](call)
     * [專案欣賞](project)
-
+* [Nand2tetris 投影片](n2tSlide)
 
 

@@ -5,3 +5,4 @@
 * [親手打造 Dynamic Library Loader](http://blog.linux.org.tw/~jserv/archives/002120.html)
 * [The 101 of ELF files on Linux: Understanding and Analysis](https://linux-audit.com/elf-binaries-on-linux-understanding-and-analysis/)
 * [Acronyms relevant to Executable and Linkable Format (ELF)](https://www.cs.stevens.edu/~jschauma/631/elf.html)
+* https://github.com/jserv/amacc

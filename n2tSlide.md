@@ -16,3 +16,5 @@
 ## 台大莊永裕修改版
 
 * https://www.csie.ntu.edu.tw/~cyy/courses/introCS/18fall/lectures/
+  * [第 4 章 機器語言](https://www.csie.ntu.edu.tw/~cyy/courses/introCS/18fall/lectures/handouts/lec08_HackML.pdf)
+  * [第 5 章 計算機結構](https://www.csie.ntu.edu.tw/~cyy/courses/introCS/18fall/lectures/handouts/lec09_HackArch.pdf)

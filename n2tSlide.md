@@ -5,12 +5,14 @@
 * [第 3 章 循序邏輯](https://www.slideshare.net/ccckmit/sequential-logic-123058006)
 * [第 4 章 機器語言](https://www.slideshare.net/ccckmit/machine-language-123058004)
 * [第 5 章 計算機結構](https://www.slideshare.net/ccckmit/computer-architecture-123058008)
-* [第六章 組譯器](https://www.slideshare.net/ccckmit/lecture-06-assembler)
-* [第七章 虛擬機 1](https://www.slideshare.net/ccckmit/lecture-07-virtual-machine-i)
-* [第八章 虛擬機 2](https://www.slideshare.net/ccckmit/lecture-08-virtual-machine-ii)
-* [第九章 高階語言](https://www.slideshare.net/ccckmit/lecture-09-high-level-language)
-* [第10章 編譯器 1](https://www.slideshare.net/ccckmit/lecture-10-compiler-i)
+* [第 6 章 組譯器](https://www.slideshare.net/ccckmit/lecture-06-assembler)
+* [第 7 章 虛擬機 1](https://www.slideshare.net/ccckmit/lecture-07-virtual-machine-i)
+* [第 8 章 虛擬機 2](https://www.slideshare.net/ccckmit/lecture-08-virtual-machine-ii)
+* [第 9 章 高階語言](https://www.slideshare.net/ccckmit/lecture-09-high-level-language)
+* [第 10 章 編譯器 1](https://www.slideshare.net/ccckmit/lecture-10-compiler-i)
 * [第 11 章 編譯器 2](https://www.slideshare.net/ccckmit/lecture-11-compiler-ii)
 * [第 12 章 作業系統](https://www.slideshare.net/ccckmit/lecture-12-os-123057446)
 
+## 台大莊永裕修改版
 
+* https://www.csie.ntu.edu.tw/~cyy/courses/introCS/18fall/lectures/

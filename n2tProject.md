@@ -6,8 +6,10 @@
 * JavaScript 版 -- https://github.com/ccckmit/nand2tetris_projects
 * Python 版 -- https://github.com/havivha/Nand2Tetris
 * Java 版 -- https://github.com/xctom/Nand2Tetris/tree/master/projects
+* Go 版 -- https://github.com/uiureo/jack
 
 ## HackComputer 的虛擬機
 
+* https://github.com/gurpinars/hvm
 * https://github.com/jameskirkwood/ds-hack-emu
 

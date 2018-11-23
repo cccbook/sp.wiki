@@ -1,17 +1,19 @@
-## 系統程式
-* [手動做法](hand)
-    * [從 C 到組合語言](c2asm)
-    * [從組合語言到機器碼](asm2bin)
-* [Nand2tetris](n2t)
+## [Nand2tetris](n2t)
     * [高階語言轉中間碼](n2tCompile)
     * [中間碼轉組合語言](n2tVm2asm)
     * [組合語言轉機器碼](n2tAssemble)
     * [虛擬機執行機器碼](n2tCpuVm)
-* [組譯器](assembler)
+    * [投影片](n2tSlide)
     * [Hack 組譯器](HackAssembler)
-* [虛擬機](vm)
+    * [Hack 虛擬機](hackVm)
     * [HackCPU虛擬機](cpuVm)
-    * [中間碼虛擬機](hackVm)
+
+## 系統程式
+* [手動做法](hand)
+    * [從 C 到組合語言](c2asm)
+    * [從組合語言到機器碼](asm2bin)
+* [組譯器](assembler)
+* [虛擬機](vm)
 * [編譯器](compiler)
     * [高階語言](language)
     * [BNF語法](grammar)
@@ -35,6 +37,6 @@
     * [C語言](C)
     * [函數呼叫](call)
     * [專案欣賞](project)
-* [Nand2tetris 投影片](n2tSlide)
+
 
 

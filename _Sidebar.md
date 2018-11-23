@@ -3,10 +3,11 @@
 * [中間碼轉組合語言](n2tVm2asm)
 * [組合語言轉機器碼](n2tAssemble)
 * [虛擬機執行機器碼](n2tCpuVm)
-* [投影片](n2tSlide)
 * [Hack 組譯器](HackAssembler)
 * [Hack 虛擬機](hackVm)
 * [HackCPU虛擬機](cpuVm)
+* [投影片](n2tSlide)
+* [習題](n2tProject)
 
 ## 系統程式
 * [手動做法](hand)

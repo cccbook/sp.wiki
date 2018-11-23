@@ -6,6 +6,7 @@
 * [Hack 組譯器](HackAssembler)
 * [Hack 虛擬機](hackVm)
 * [HackCPU虛擬機](cpuVm)
+* [Hack 高階語言](hackLang)
 * [投影片](n2tSlide)
 * [習題](n2tProject)
 

@@ -27,8 +27,6 @@
     * [記憶體管理](memory)
     * [輸出入](io)
     * [中斷](interrupt)
-
-## 附錄
 * [Linux](linux)
     * [Shell](shell)
     * [ELF目的檔](elf)

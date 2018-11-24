@@ -3,7 +3,7 @@
 * [中間碼轉組合語言](n2tVm2asm)
 * [組合語言轉機器碼](n2tAssemble)
 * [虛擬機執行機器碼](n2tCpuVm)
-* [Hack CPU虛擬機](cpuVm)
+* [Hack CPU 虛擬機](cpuVm)
 * [Hack 組譯器](HackAssembler)
 * [Hack 中間碼虛擬機](hackVm)
 * [Jack 高階語言](jack)

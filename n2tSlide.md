@@ -18,3 +18,15 @@
 * https://www.csie.ntu.edu.tw/~cyy/courses/introCS/18fall/lectures/
   * [第 4 章 機器語言](https://www.csie.ntu.edu.tw/~cyy/courses/introCS/18fall/lectures/handouts/lec08_HackML.pdf)
   * [第 5 章 計算機結構](https://www.csie.ntu.edu.tw/~cyy/courses/introCS/18fall/lectures/handouts/lec09_HackArch.pdf)
+
+## 羅習五作業系統
+
+* [作業系統 第 1 章](https://www.slideshare.net/ccckmit/ss-127408812)
+* [作業系統 第 2 章](https://www.slideshare.net/ccckmit/ss-127410201)
+* [作業系統 第 3 章](https://www.slideshare.net/ccckmit/ss-127408898)
+* [作業系統 第 4 章](https://www.slideshare.net/ccckmit/ss-127408907)
+* [作業系統 第 5 章](https://www.slideshare.net/ccckmit/ss-127408925)
+* [作業系統 第 6 章](https://www.slideshare.net/ccckmit/ss-127408926)
+* [作業系統 第 7 章](https://www.slideshare.net/ccckmit/ss-127408990)
+* [作業系統 第 8 章](https://www.slideshare.net/ccckmit/ss-127410172)
+* [作業系統 第 9 章](https://www.slideshare.net/ccckmit/ss-127410823)

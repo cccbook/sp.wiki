@@ -1,10 +1,10 @@
 # Nand2tetris 舊版投影片
 
-* [第 1 章 簡介](https://www.slideshare.net/ccckmit/introduction-123058009)
-* [第 2 章 布林算術](https://www.slideshare.net/ccckmit/boolean-arithmetic)
-* [第 3 章 循序邏輯](https://www.slideshare.net/ccckmit/sequential-logic-123058006)
-* [第 4 章 機器語言](https://www.slideshare.net/ccckmit/machine-language-123058004)
-* [第 5 章 計算機結構](https://www.slideshare.net/ccckmit/computer-architecture-123058008)
+* [第 1 章 簡介](https://www.slideshare.net/ccckmit/nand2tetris-127760875)
+* [第 2 章 布林算術](https://www.slideshare.net/ccckmit/nand2tetris-127760880)
+* [第 3 章 循序邏輯](https://www.slideshare.net/ccckmit/nand2tetris-127760882)
+* [第 4 章 機器語言](https://www.slideshare.net/ccckmit/nand2tetris-127760883)
+* [第 5 章 計算機結構](https://www.slideshare.net/ccckmit/nand2tetris-127760884)
 * [第 6 章 組譯器](https://www.slideshare.net/ccckmit/lecture-06-assembler)
 * [第 7 章 虛擬機 1](https://www.slideshare.net/ccckmit/lecture-07-virtual-machine-i)
 * [第 8 章 虛擬機 2](https://www.slideshare.net/ccckmit/lecture-08-virtual-machine-ii)

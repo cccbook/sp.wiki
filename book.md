@@ -1,8 +1,9 @@
 # 系統程式 -- 書籍
 
 
-## 陳鍾誠 -- 系統程式 (SlideShare 私人，非公開)
+## 陳鍾誠 -- 系統程式
 
+> SlideShare 私人，非公開
 
 * [系統程式 -- 前言](https://www.slideshare.net/secret/3QoPQ49UHsd8cT)
 * [系統程式 -- 第 1 章 系統軟體 ](https://www.slideshare.net/secret/LAW9LFf69YTLA)

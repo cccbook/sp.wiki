@@ -7,18 +7,17 @@
 * [投影片](n2tSlide)
 * [習題](n2tProject)
 
-## 工具鏈
+## [手動做法](hand)
+* [從 C 到組合語言](c2asm)
+* [從組合語言到機器碼](asm2bin)
 
+## 工具鏈
 * [gcc編譯器](gcc)
 * [GNU 組合語言](gas)
 * [目的檔](obj)
+* [鏈結器](linker)
 
-
-## 系統程式
-
-* [手動做法](hand)
-    * [從 C 到組合語言](c2asm)
-    * [從組合語言到機器碼](asm2bin)
+## 原理與實作
 * [組譯器](assembler)
 * [虛擬機](vm)
 * [編譯器](compiler)
@@ -34,14 +33,17 @@
     * [記憶體管理](memory)
     * [輸出入](io)
     * [中斷](interrupt)
-* [Linux](linux)
-    * [Shell](shell)
-    * [ELF目的檔](elf)
-    * [LD連結檔](ld)
-    * [組合語言](assembly)
-    * [C語言](C)
-    * [函數呼叫](call)
-    * [專案欣賞](project)
+
+## [Linux](linux)
+* [Shell](shell)
+* [ELF目的檔](elf)
+* [LD連結檔](ld)
+* [組合語言](assembly)
+* [C語言](C)
+* [函數呼叫](call)
+
+## [參考文獻](reference)
+* [專案欣賞](project)
 * [書籍](book)
 
 

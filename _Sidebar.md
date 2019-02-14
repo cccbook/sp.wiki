@@ -45,6 +45,7 @@
 ## [參考文獻](reference)
 * [專案欣賞](project)
 * [書籍](book)
+* [其他](other)
 
 
 

@@ -5,9 +5,10 @@
 * [Jserv: 你所不知道的 C 語言](http://hackfoldr.org/dykc/)
 * [C语言编程透视](https://github.com/tinyclub/open-c-book)
 
-## Object
+## Object & Pointer
 
-* http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1256.pdf
+* [你所不知道的C語言：指標篇](http://hackfoldr.org/dykc/https%253A%252F%252Fhackmd.io%252Fs%252FHyBPr9WGl)
+* [C 語言規格書 PDF](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1256.pdf)
 
 ```
 3.14 

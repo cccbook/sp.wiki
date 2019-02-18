@@ -19,7 +19,9 @@
 
 * [Ian Wienand:Computer Science from the Bottom Up](https://www.bottomupcs.com/index.xhtml) (讚!)
     * https://github.com/ianw/bottomupcs (原始檔)
+    * 中文翻譯 -- https://github.com/cccbook/bottomupcs/wiki
     * PDF 版 -- https://cccbook.github.io/sp/docs/ComputerScienceFromTheBottomUp.pdf
+* [C4 編譯器](https://github.com/cccbook/c4/wiki)
 * [c0c 編譯器](https://github.com/cccbook/c0c/wiki)
 
 

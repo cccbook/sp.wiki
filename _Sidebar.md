@@ -1,4 +1,5 @@
-## [Nand2tetris](n2t)
+## Nand2tetris
+* [核心觀念](n2t)
 * [Hack CPU 虛擬機](cpuVm)
 * [Hack 組譯器](HackAssembler)
 * [Hack 中間碼虛擬機](hackVm)

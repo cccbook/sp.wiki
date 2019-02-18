@@ -13,10 +13,9 @@
 7. 操作 -- Linux 系統程式設計 (thread, process, ipc, socket)
 8. 理論 -- 作業系統 (並解析 hackOS, mini-arm-os 與 seL4)
 
-
-
 ## 參考
 
+* https://www.nand2tetris.org/
 * [Ian Wienand:Computer Science from the Bottom Up](https://www.bottomupcs.com/index.xhtml) (讚!)
     * https://github.com/ianw/bottomupcs (原始檔)
     * 中文翻譯 -- https://github.com/cccbook/bottomupcs/wiki

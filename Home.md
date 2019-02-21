@@ -14,8 +14,9 @@
 8. 理論 -- 作業系統 (並解析 hackOS, mini-arm-os 與 seL4)
 9. 操作 -- 高階語言 JavaScript 的系統程式
 
-## 參考
+## 閱讀
 
+* [陳鍾誠的 C 語言教材](http://misavo.com/view/ccc/c1.md)
 * https://www.nand2tetris.org/
 * [Ian Wienand:Computer Science from the Bottom Up](https://www.bottomupcs.com/index.xhtml) (讚!)
     * https://github.com/ianw/bottomupcs (原始檔)

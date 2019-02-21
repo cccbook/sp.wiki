@@ -12,6 +12,7 @@
 6. 理論 -- 從編譯器到機器碼 (接著用 c4 與 c0c 作為完整範例) 
 7. 操作 -- Linux 系統程式設計 (thread, process, ipc, socket)
 8. 理論 -- 作業系統 (並解析 hackOS, mini-arm-os 與 seL4)
+9. 操作 -- 高階語言 JavaScript 的系統程式
 
 ## 參考
 

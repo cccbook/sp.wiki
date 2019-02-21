@@ -18,7 +18,7 @@
 
 * [陳鍾誠的 C 語言教材](http://misavo.com/view/ccc/c1.md)
 * https://www.nand2tetris.org/
-* [Ian Wienand:Computer Science from the Bottom Up](https://www.bottomupcs.com/index.xhtml) (讚!)
+* [Ian Wienand:Computer Science from the Bottom Up](https://www.bottomupcs.com/index.xhtml) 
     * https://github.com/ianw/bottomupcs (原始檔)
     * 中文翻譯 -- https://github.com/cccbook/bottomupcs/wiki
     * PDF 版 -- https://cccbook.github.io/sp/docs/ComputerScienceFromTheBottomUp.pdf

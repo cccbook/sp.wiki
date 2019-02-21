@@ -3,8 +3,8 @@
 * [Hack CPU 虛擬機](cpuVm)
 * [Hack 組譯器](HackAssembler)
 * [Hack 中間碼虛擬機](hackVm)
-* [Jack 高階語言](jack)
-* [Jack 編譯器](jackCompiler)
+* [Jack 語言與編譯器](jack)
+* [HackOS 作業系統](hackOs)
 * [投影片](n2tSlide)
 * [習題](n2tProject)
 

@@ -1,4 +1,4 @@
-# Nand2tetris -- 高階語言
+# 高階語言
 
 1. 先用簡單運算式編譯器講解 BNF, EBNF 語法
     * https://github.com/cccbook/sp/tree/master/code/c/02-compiler/01-compileExp

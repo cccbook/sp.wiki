@@ -24,33 +24,32 @@ Char   = .
 ## 極簡 C 語言
 
 ```
-F       = (E) | Number | Id
-E       = F (op E)*
+PROG    = STMT
 STMT    = WHILE | BLOCK | ASSIGN
-ASSIGN  = id '=' E;
 WHILE   = while (E) STMT
 BLOCK   = { STMT* }
-PROG    = STMT
+ASSIGN  = id '=' E;
+E       = F (op E)*
+F       = (E) | Number | Id
 ```
 
 ## C0 語言
 
 ```
-P        = ((E) | Number | Literal | ID) ([E] | (LIST<E>) | ++ | --)      // ID (LIST<E>)   == CALL
-F        = (++ | -- | [*&+-~!])? P
-E        = F (op F)*
+PROG     = (INCLUDE | DECL | FUNCTION)*
+INCLUDE  = #...>
+DECL     = *? ASSIGN
+FUNCTION = type id (PARAM_LIST) BLOCK
+STMT     = WHILE | IF | BLOCK | RETURN | VAR ; | ASSIGN;
 WHILE    = while (E) STMT
 IF       = if (E) STMT (else STMT)?
 BLOCK    = { LIST<VAR> STMT* }
 RETURN   = return E;
-CALL(id) = id ( LIST<E> )
 ASSIGN   = P (=E)?
-DECL     = *? ASSIGN
-STMT     = WHILE | IF | BLOCK | RETURN | VAR ; | ASSIGN;
+CALL(id) = id ( LIST<E> )
 VAR      = Type LIST<DECL>
-PROG     = (INCLUDE | DECL | FUNCTION)*
-INCLUDE  = #...>
-FUNCTION = type id (PARAM_LIST) BLOCK
-DECL     = type id (, id)* ;
+E        = F (op F)*
+F        = (++ | -- | [*&+-~!])? P
+P        = ((E) | Number | Literal | ID) ([E] | (LIST<E>) | ++ | --)      // ID (LIST<E>)   == CALL(id)
 ```
 

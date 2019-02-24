@@ -5,6 +5,7 @@
 * [組合語言](assembly)
 * [組譯器](assembler)
 * [虛擬機](vm)
+* [目的檔](objFile)
 * [作業系統](os)
 * [Nand2tetris](nand2tetris)
 * [Posix](posix)

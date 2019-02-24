@@ -51,3 +51,14 @@
 * [系統程式 -- 第 11 章 系統軟體 ](https://www.slideshare.net/secret/FDpiXUVhE6wO5f)
 * [系統程式 -- 第 12 章 系統軟體 ](https://www.slideshare.net/secret/uHRJ3ZJBZwSZ8r)
 * [系統程式 -- 附錄](https://www.slideshare.net/secret/1M1pJ3xNDWOlrT)
+
+## Jserv
+
+* https://disp.cc/b/163-baku
+    * Re: [問卦] 作業系統是不是理科最簡單科目
+* 課程
+    * [Linux 核心設計系列講座](http://hackfoldr.org/linux/)
+    * [現代處理器設計：原理和關鍵特徵](http://hackfoldr.org/cpu/)
+    * [你所不知道的 C 語言系列講座](http://hackfoldr.org/dykc/)
+    * [手機裡頭的 ARM 處理器：系列講座](http://hackfoldr.org/arm/)
+    * [作業系統概念和文藝復興](http://hackfoldr.org/oscar/)

@@ -1,3 +1,10 @@
+## 系統程式
+* [理論觀念](theory)
+* [Gcc](gcc)
+* [Nand2tetris](nand2tetris)
+* [Linux](Linux)
+* [授課時程](schedule)
+
 ## Nand2tetris
 * [核心觀念](n2t)
 * [Hack CPU 虛擬機](cpuVm)

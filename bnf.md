@@ -36,7 +36,7 @@ PROG    = STMT
 ## C0 語言
 
 ```
-P        = ((E) | Number | Literal | ID) ([E] | (LIST<E>) | ++ | --)
+P        = ((E) | Number | Literal | ID) ([E] | (LIST<E>) | ++ | --)      // ID (LIST<E>)   == CALL
 F        = (++ | -- | [*&+-~!])? P
 E        = F (op F)*
 WHILE    = while (E) STMT

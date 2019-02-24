@@ -6,4 +6,4 @@
 * 排程 (Scheduling)
 * 記憶體管理 (memory)
 * 輸出入 (io)
-* 中斷(interrupt)
+* 中斷 (interrupt)

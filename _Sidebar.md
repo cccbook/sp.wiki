@@ -9,6 +9,8 @@
 * [Nand2tetris](nand2tetris)
 * [Posix](posix)
 * [Linux](Linux)
+
+## 參考資源
 * [授課時程](schedule)
 * [專案欣賞](project)
 * [參考資源](book)

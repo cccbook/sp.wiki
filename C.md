@@ -1,5 +1,6 @@
 # C 語言
 
+* [陳鍾誠的 C 語言教材](http://misavo.com/view/ccc/c1.md)
 * [Ian Wienand:Computer Science from the Bottom Up](https://www.bottomupcs.com/index.xhtml) (讚!)
     * https://github.com/ianw/bottomupcs (原始檔)
 * [Jserv: 你所不知道的 C 語言](http://hackfoldr.org/dykc/)

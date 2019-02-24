@@ -21,4 +21,36 @@ Id     = [A-Z_][A-Z0-9_]*
 Char   = .
 ```
 
-## 
+## 極簡 C 語言
+
+```
+F       = (E) | Number | Id
+E       = F (op E)*
+STMT    = WHILE | BLOCK | ASSIGN
+ASSIGN  = id '=' E;
+WHILE   = while (E) STMT
+BLOCK   = { STMT* }
+PROG    = STMT
+```
+
+## C0 語言
+
+```
+P        = ((E) | Number | Literal | ID) ([E] | (LIST<E>) | ++ | --)
+F        = (++ | -- | [*&+-~!])? P
+E        = F (op F)*
+WHILE    = while (E) STMT
+IF       = if (E) STMT (else STMT)?
+BLOCK    = { LIST<VAR> STMT* }
+RETURN   = return E;
+CALL(id) = id ( LIST<E> )
+ASSIGN   = P (=E)?
+DECL     = *? ASSIGN
+STMT     = WHILE | IF | BLOCK | RETURN | VAR ; | ASSIGN;
+VAR      = Type LIST<DECL>
+PROG     = (INCLUDE | DECL | FUNCTION)*
+INCLUDE  = #...>
+FUNCTION = type id (PARAM_LIST) BLOCK
+DECL     = type id (, id)* ;
+```
+

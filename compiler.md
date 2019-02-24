@@ -1,7 +1,5 @@
 # 編譯器
 
-* [高階語言](language)
-* [BNF語法](grammar)
 * [詞彙掃描](lexer)
 * [語法剖析](parser)
 * [代碼產生](codegen)

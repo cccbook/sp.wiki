@@ -1,5 +1,14 @@
 # 系統程式參考資源
 
+* [陳鍾誠的 C 語言教材](http://misavo.com/view/ccc/c1.md)
+* https://www.nand2tetris.org/
+* [Ian Wienand:Computer Science from the Bottom Up](https://www.bottomupcs.com/index.xhtml) 
+    * https://github.com/ianw/bottomupcs (原始檔)
+    * 中文翻譯 -- https://github.com/cccbook/bottomupcs/wiki
+    * PDF 版 -- https://cccbook.github.io/sp/docs/ComputerScienceFromTheBottomUp.pdf
+* [C4 編譯器](https://github.com/cccbook/c4/wiki)
+* [c0c 編譯器](https://github.com/cccbook/c0c/wiki)
+
 # Nand2tetris 舊版投影片
 
 * [第 1 章 簡介](https://www.slideshare.net/ccckmit/nand2tetris-127760875)

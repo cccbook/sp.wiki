@@ -21,7 +21,7 @@ Id     = [A-Z_][A-Z0-9_]*
 Char   = .
 ```
 
-## 極簡 C 語言
+## 包含 while 的語法
 
 ```
 PROG    = STMT

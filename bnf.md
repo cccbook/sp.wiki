@@ -114,3 +114,8 @@ P        = ((E) | Number | Literal | ID) ([E] | (LIST<E>) | ++ | --)      // ID 
 
 	unop ::= `-´ | not | `#´
 ```
+
+## C 語言的 BNF 語法
+
+* http://sp1.wikidot.com/csyntax
+

@@ -1,7 +1,20 @@
 # 啟動程式 (BootLoader)
 
+## 組合語言部分
 
-## Nand2tetris
+* https://github.com/cccbook/sp/blob/master/code/js/07-vm-hack/js/vmh.js
+
+```
+function init() {
+  comment("init");
+  A('256');
+  C('D=A');
+  compToReg('SP', 'D');    // SP=256
+  cmdCall('Sys.init', 0);  // call Sys.init()
+}
+```
+
+## 接上虛擬機之後
 
 * https://github.com/cccbook/sp/blob/master/code/nand2tetris/08/FunctionCalls/NestedCall/Sys.vm
 

@@ -14,7 +14,7 @@ function init() {
 }
 ```
 
-## 接上虛擬機之後
+## 接上虛擬機之後 (NextedCall 測試)
 
 * https://github.com/cccbook/sp/blob/master/code/nand2tetris/08/FunctionCalls/NestedCall/Sys.vm
 
@@ -53,4 +53,64 @@ push constant 12
 add
 return
 
+```
+
+## 接上虛擬機之後 (完整)
+
+* 全部 -- https://github.com/havivha/Nand2Tetris/tree/master/12
+    * https://github.com/havivha/Nand2Tetris/blob/master/12/Keyboard.jack
+    * https://github.com/havivha/Nand2Tetris/blob/master/12/Screen.jack
+    * https://github.com/havivha/Nand2Tetris/blob/master/12/Array.jack
+    * https://github.com/havivha/Nand2Tetris/blob/master/12/Memory.jack
+    * https://github.com/havivha/Nand2Tetris/blob/master/12/Output.jack
+    * https://github.com/havivha/Nand2Tetris/blob/master/12/String.jack
+
+* Sys.jack -- https://github.com/havivha/Nand2Tetris/blob/master/12/SysTest/Sys.jack
+
+```
+// This file is part of www.nand2tetris.org
+// and the book "The Elements of Computing Systems"
+// by Nisan and Schocken, MIT Press.
+// File name: projects/12/Sys.jack
+
+/**
+ * A library of basic system services.
+ */
+class Sys {
+
+    /** Performs all the initializations required by the OS. */
+    function void init() {
+        do Math.init();
+        do Output.init();
+        do Screen.init();
+        do Keyboard.init();
+        do Memory.init();
+        do Main.main();
+    }
+
+    /** Halts execution. */
+    function void halt() {
+        while(true){}
+    }
+
+    /** Waits approximately duration milliseconds and then returns. */
+    function void wait(int duration) {
+        var int i, j;
+        let i = 0;
+        while( i < duration ) {
+            let j = 0;
+            while( j < 200 ) {
+                let j = j + 1;
+            }
+            let i = i + 1;
+        }
+    }
+
+    /** Prints the given error code in the form "ERR<errorCode>", and halts. */
+    function void error(int errorCode) {
+        do Output.printString("Err");
+        do Output.printInt(errorCode);
+        do halt();
+    }
+}
 ```

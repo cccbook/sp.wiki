@@ -27,3 +27,37 @@ mult:
 // ....                                             // access b by FP-1
   RETURN
 ```
+
+## Hack CPU 實作函數呼叫
+
+```
+使用暫存器傳遞參數
+// LD R1, x
+@x
+D=M
+@R1
+M=D
+// LD R2, y
+@y
+D=M
+@R2
+M=D
+// CALL mult
+@multNext
+D=A
+@SP
+M=D
+M=M+1
+
+@mult
+0; JMP
+(multNext)
+
+...
+
+(mult)
+// calculate R1 = R1*R2 
+
+@multNext
+0; JMP
+```

@@ -1,5 +1,12 @@
 # 虛擬機
 
+## HackCPU 虛擬機
+
 * [模擬 HackCPU 的虛擬機](hackCpuVm)
+
+
+## HackVM 虛擬機
+
+* [將 HackVM 對應到 HackCPU](hackVmToCPU)
 * [HackVM 堆疊式虛擬機](hackVm)
 * [HackVM 函數呼叫如何處理](hackVmCall)

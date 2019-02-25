@@ -1,5 +1,13 @@
 # 啟動程式 (BootLoader)
 
+## C 語言的啟動程式
+
+* 用 C 語言寫《嵌入式作業系統》
+    * 啟動程式與連結檔 http://misavo.com/view/c0/link.md
+
+## Nand2tetris
+
+
 ## 組合語言部分
 
 * https://github.com/cccbook/sp/blob/master/code/js/07-vm-hack/js/vmh.js

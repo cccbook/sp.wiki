@@ -25,7 +25,7 @@ mult:
 // calculate R1 = R1*R2      POP R1, b              MOV FP, SP
                              POP R2, a              // access a by FP-2
 // ....                                             // access b by FP-1
-  RETURN
+  RET
 ```
 
 ## Hack CPU 實作函數呼叫
@@ -58,6 +58,7 @@ M=M+1
 (mult)
 // calculate R1 = R1*R2 
 
+// RET
 @multNext
 0; JMP
 ```

@@ -15,6 +15,44 @@ Can be used with or without the VM bootstrap code.
 [this guide]:https://www.nand2tetris.org/copy-of-hdl-survival-guide
 [this stack diagram]:https://www.nand2tetris.org/copy-of-nestedcall
 
+## 實作
+
+```
+
+function cmdCall(name, n) {
+  var returnAddress = newLabel();
+  cmdPush("constant", returnAddress); // push return_address
+  cmdPush("reg", R_LCL);              // push LCL
+  cmdPush("reg", R_ARG);              // push ARG
+  cmdPush("reg", R_THIS);             // push THIS
+  cmdPush("reg", R_THAT);             // push THAT
+  loadSeg("R"+R_SP, -n-5);
+  compToReg(R_ARG, 'D');              // ARG=SP-n-5
+  regToReg(R_LCL, R_SP);              // LCL=SP
+  A(name);                            // A=function_name
+  C('0; JMP');                        // 0;JMP
+  cmdLabel(returnAddress);            // (return_address)
+}
+...
+function cmdReturn() {
+  regToReg(R_FRAME, R_LCL);   // R_FRAME = R_LCL
+  A("5");                     // A=5 ??
+  C("A=D-A");                 // A=FRAME-5
+  C("D=M");                   // D=M
+  compToReg(R_RET, 'D');      // RET=*(FRAME-5)
+  cmdPop("argument", 0);      // *ARG=return value
+  regToDest('D', R_ARG);      // D=ARG
+  compToReg(R_SP, 'D+1');     // SP=ARG+1
+  prevFrameToReg(R_THAT);     // THAT=*(FRAME-1)
+  prevFrameToReg(R_THIS);     // THIS=*(FRAME-2)
+  prevFrameToReg(R_ARG);      // ARG=*(FRAME-3)
+  prevFrameToReg(R_LCL);      // LCL=*(FRAME-4)
+  prevFrameToReg(R_RET);      // A=RET
+  C("0; JMP");                // goto RET
+}
+
+```
+
 ## 虛擬機中間碼
 
 * https://github.com/cccbook/sp/blob/master/code/nand2tetris/08/FunctionCalls/FibonacciElement/Main.vm

@@ -1,5 +1,20 @@
 # HackVM 函數呼叫如何處理
 
+第八章習題 : https://www.nand2tetris.org/project08
+
+NestedCall: Sys.vm
+
+An optional and intermediate test, which may be useful when SimpleFunction (the previous test) passes but FibonacciElement (the next test) fails.
+
+Tests several requirements of the function calling protocol. 
+
+For more information about this optional test, see [this guide] and [this stack diagram] . 
+
+Can be used with or without the VM bootstrap code.
+
+[this guide]:https://www.nand2tetris.org/copy-of-hdl-survival-guide
+[this stack diagram]:https://www.nand2tetris.org/copy-of-nestedcall
+
 ## 虛擬機中間碼
 
 * https://github.com/cccbook/sp/blob/master/code/nand2tetris/08/FunctionCalls/FibonacciElement/Main.vm

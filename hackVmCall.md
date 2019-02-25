@@ -36,7 +36,7 @@ function cmdCall(name, n) {
 ...
 function cmdReturn() {
   regToReg(R_FRAME, R_LCL);   // R_FRAME = R_LCL
-  A("5");                     // A=5 ??
+  A("5");                     // A=5
   C("A=D-A");                 // A=FRAME-5
   C("D=M");                   // D=M
   compToReg(R_RET, 'D');      // RET=*(FRAME-5)

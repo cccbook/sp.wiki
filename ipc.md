@@ -20,7 +20,7 @@ Pipe, Shared Memory, Signal
     * [HTTP 請求方法 (Request Method)](https://notfalse.net/43/http-request-method)
     * [HTTP 請求方法 — HEAD、PUT、DELETE](https://notfalse.net/45/http-head-put-delete)
     * [HTTP 快取 (Cache)](https://notfalse.net/54/http-cache)
-* [Google: Web Fundamentals 課程](https://developers.google.com/web/fundamentals/?hl=zh-tw) (讚!)
+* [Google: Web Fundamentals 課程](https://developers.google.com/web/fundamentals/?hl=zh-tw)
     * [HTTP 快取](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching?hl=zh-tw)
 * [Beej's Guide to Network Programming 正體中文版](http://beej-zhtw.netdpi.net/05-system-call-or-bust/5-7-send)
 * [TCP Socket Programming 學習筆記](http://zake7749.github.io/2015/03/17/SocketProgramming/)

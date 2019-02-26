@@ -1,13 +1,14 @@
 # 行程通訊 (Inter Process Communciation)
 
-Pipe, Shared Memory, Signal, Socket
+Pipe, Shared Memory, Signal
 
 * https://github.com/cccbook/sp/tree/master/code/c/07-linux/03-ipc
 * https://github.com/cccbook/sp/tree/master/code/c/07-linux/04-signal
-* https://github.com/cccbook/sp/tree/master/code/c/07-linux/19-socket
-    * https://github.com/cccbook/sp/tree/master/code/c/07-linux/19-socket/httpClient
 
 ## 網路 Socket
+
+* 程式範例 -- https://github.com/cccbook/sp/tree/master/code/c/07-linux/19-socket
+    * https://github.com/cccbook/sp/tree/master/code/c/07-linux/19-socket/httpClient
 
 * [NotFalse 技術客: HTTP 教學系列](https://notfalse.net/http-series) -- 鄭中勝 (讚!)
     * [以 C Socket 實作 HTTP Client](https://notfalse.net/47/c-socket-http-client) (讚!)

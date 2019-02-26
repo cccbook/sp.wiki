@@ -11,6 +11,7 @@ Pipe, Shared Memory, Signal
     * https://github.com/cccbook/sp/tree/master/code/c/07-linux/19-socket/httpClient
 
 * [NotFalse 技術客: HTTP 教學系列](https://notfalse.net/http-series) -- 鄭中勝 (讚!)
+    * 全部原始碼 -- https://github.com/JS-Zheng/blog
     * [以 C Socket 實作 HTTP Client](https://notfalse.net/47/c-socket-http-client) (讚!)
     * 原始碼 -- https://github.com/JS-Zheng/blog/blob/master/47.%20C%20Socket%20HTTP%20Client/main.c
     * [HTTP/1.1 — 超文本傳輸協定 (Hypertext Transfer Protocol)](https://notfalse.net/33/http1_1)

@@ -8,8 +8,6 @@
 * [目的檔](objFile)
 * [作業系統](os)
 * [Nand2tetris](nand2tetris)
-* [Posix](posix)
-* [Linux](Linux)
 
 ## 參考資源
 * [C 語言](C)

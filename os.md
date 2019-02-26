@@ -1,5 +1,7 @@
 # 作業系統 OS
 
+* [ccc: Linux 作業系統核心](http://ccckmit.wikidot.com/lk:main)
+
 ## 概念
 * [啟動程式 (BootLoader)](bootLoader)
 * [線程 (Thread)](thread)

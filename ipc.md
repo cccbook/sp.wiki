@@ -9,6 +9,7 @@ Pipe, Shared Memory, Signal, Socket
 ## 網路 Socket
 
 * [以 C Socket 實作 HTTP Client](https://notfalse.net/47/c-socket-http-client) (讚!)
+    * https://github.com/JS-Zheng/blog/blob/master/47.%20C%20Socket%20HTTP%20Client/main.c
 * [Beej's Guide to Network Programming 正體中文版](http://beej-zhtw.netdpi.net/05-system-call-or-bust/5-7-send)
 * [TCP Socket Programming 學習筆記](http://zake7749.github.io/2015/03/17/SocketProgramming/)
 * [Bear實驗室：網路通訊之什麼是Socket?](http://www.takobear.tw/2014/02/28/bearsocket/)

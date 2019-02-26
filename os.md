@@ -1,5 +1,6 @@
 # 作業系統 OS
 
+## 概念
 * [啟動程式 (BootLoader)](bootLoader)
 * [線程 (Thread)](thread)
 * [行程 (Process)](process)
@@ -10,3 +11,11 @@
 * [中斷 (interrupt)](interrupt)
 * [工作切換 (Task Switch)](taskSwitch)
 
+## 實作
+
+* [Shell](shell)
+* [ELF目的檔](elf)
+* [LD連結檔](ld)
+* [組合語言](assembly)
+* [C語言](C)
+* [函數呼叫](call)

@@ -8,8 +8,12 @@ Pipe, Shared Memory, Signal, Socket
 
 ## 網路 Socket
 
-* [以 C Socket 實作 HTTP Client](https://notfalse.net/47/c-socket-http-client) (讚!)
-    * https://github.com/JS-Zheng/blog/blob/master/47.%20C%20Socket%20HTTP%20Client/main.c
+* NotFalse 技術客 -- 鄭中勝
+    * [以 C Socket 實作 HTTP Client](https://notfalse.net/47/c-socket-http-client) (讚!)
+    * 原始碼 -- https://github.com/JS-Zheng/blog/blob/master/47.%20C%20Socket%20HTTP%20Client/main.c
+    * [HTTP/1.1 — 超文本傳輸協定 (Hypertext Transfer Protocol)](https://notfalse.net/33/http1_1)
+    * [HTTP GET vs POST](https://notfalse.net/44/http-get-vs-post) (讚!)
+    * [HTTP 酬載 — Content-Length, Transfer-Encoding, Content-Range, Trailer](https://notfalse.net/42/http-payload)
 * [Beej's Guide to Network Programming 正體中文版](http://beej-zhtw.netdpi.net/05-system-call-or-bust/5-7-send)
 * [TCP Socket Programming 學習筆記](http://zake7749.github.io/2015/03/17/SocketProgramming/)
 * [Bear實驗室：網路通訊之什麼是Socket?](http://www.takobear.tw/2014/02/28/bearsocket/)

@@ -11,6 +11,7 @@
 
 ## 參考資源
 * [C 語言](C)
+* [JavaScript](js)
 * [授課時程](schedule)
 * [專案欣賞](project)
 * [參考資源](book)

@@ -8,6 +8,7 @@
     * PDF 版 -- https://cccbook.github.io/sp/docs/ComputerScienceFromTheBottomUp.pdf
 * [C4 編譯器](https://github.com/cccbook/c4/wiki)
 * [c0c 編譯器](https://github.com/cccbook/c0c/wiki)
+* [How to be low-level programmer](https://bodyno.com/programmer/2017/04/18/how-to-be-low-level-programmer.html)
 
 # Nand2tetris 舊版投影片
 

@@ -9,6 +9,7 @@
 * [作業系統](os)
 * [Nand2tetris](nand2tetris)
 * [問題](question)
+* [習題](exercise)
 
 ## 參考資源
 * [C 語言](C)

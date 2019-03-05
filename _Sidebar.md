@@ -8,6 +8,7 @@
 * [目的檔](objFile)
 * [作業系統](os)
 * [Nand2tetris](nand2tetris)
+* [問題](question)
 
 ## 參考資源
 * [C 語言](C)
@@ -15,6 +16,6 @@
 * [授課時程](schedule)
 * [專案欣賞](project)
 * [參考資源](book)
-* [問題](question)
+
 
 

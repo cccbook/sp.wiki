@@ -3,6 +3,7 @@
 ## HackCPU 虛擬機
 
 * [模擬 HackCPU 的虛擬機](hackCpuVm)
+* [延伸 HackCPU 指令集](hackCpuExt)
 
 
 ## HackVM 虛擬機

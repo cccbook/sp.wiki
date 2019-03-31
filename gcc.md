@@ -1,5 +1,7 @@
 # gcc 工具鏈
 
+* [Linux Tools Quick Tutorial -- gdb 调试利器](https://linuxtools-rst.readthedocs.io/zh_CN/latest/tool/gdb.html)
+
 ## gcc編譯器
 
 * https://github.com/cccbook/sp/tree/master/code/c/01-gcc

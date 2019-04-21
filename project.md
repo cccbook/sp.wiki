@@ -26,6 +26,11 @@ HackComputer 的虛擬機
 
 * [WebAssembly 虛擬機](https://github.com/WasmVM/WasmVM)
 
+## 編輯器
+
+* https://github.com/jserv/mazu-editor
+* Build Your Own Text Editor -- https://viewsourcecode.org/snaptoken/kilo/
+
 ## 作業系統
 
 * https://github.com/mit-pdos/xv6-public

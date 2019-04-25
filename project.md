@@ -20,6 +20,7 @@ HackComputer 的虛擬機
 * https://github.com/embedded2015/rubi
 * https://github.com/rswier/c4/blob/master/c4.c (500 行)
     * https://github.com/ccc-c/c4/wiki/ (陳鍾誠的 c4 小書)
+* https://github.com/jserv/MazuCC/
 * https://github.com/jserv/amacc (1500 行)
 
 ## 虛擬機

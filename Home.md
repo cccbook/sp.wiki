@@ -24,5 +24,5 @@
     * PDF 版 -- https://cccbook.github.io/sp/docs/ComputerScienceFromTheBottomUp.pdf
 * [C4 編譯器](https://github.com/cccbook/c4/wiki)
 * [c0c 編譯器](https://github.com/cccbook/c0c/wiki)
-
+* [c2verilog工具鏈](https://github.com/cccbook/c2verilog/wiki)
 

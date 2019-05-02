@@ -3,6 +3,7 @@
 * [高階語言](language)
 * [編譯器](compiler)
 * [組合語言](assembly)
+* [記憶體配置](memory)
 * [組譯器](assembler)
 * [虛擬機](vm)
 * [目的檔](objFile)

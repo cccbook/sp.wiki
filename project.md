@@ -33,7 +33,8 @@ HackComputer 的虛擬機
 * Build Your Own Text Editor -- https://viewsourcecode.org/snaptoken/kilo/
 
 ## 作業系統
-
+* https://github.com/chyyuu/ucore_os_lab
+    * 清華大學作業系統課程實驗
 * https://github.com/mit-pdos/xv6-public
     * https://github.com/deyuhua/xv6-book-chinese
 * https://github.com/tuhdo/os01

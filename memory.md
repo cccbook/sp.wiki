@@ -15,6 +15,11 @@ Heap
 
 遞迴 Recursive 的運作原理
 
+## malloc 的運作原理
+
+* LinkedList -- https://github.com/pseudomuto/c-data-structures/blob/master/src/implementation/list.c
+
+
 ## 垃圾收集 Garbage Collection
 
 比較 C 與其他語言

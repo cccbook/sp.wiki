@@ -1,5 +1,7 @@
 # 記憶體配置
 
+* https://www.tutorialspoint.com/operating_system/index.htm
+
 ## C 的執行環境
 
 ```

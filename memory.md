@@ -29,6 +29,9 @@ Heap
 ## malloc 的運作原理
 
 * LinkedList -- https://github.com/pseudomuto/c-data-structures/blob/master/src/implementation/list.c
+* https://www.gribblelab.org/CBootCamp/7_Memory_Stack_vs_Heap.html (讚!)
+* https://www.geeksforgeeks.org/memory-layout-of-c-program/ (讚!)
+* https://en.wikipedia.org/wiki/C_dynamic_memory_allocation
 * https://en.cppreference.com/w/c/memory/malloc
 * https://www.tutorialspoint.com/operating_system/os_memory_management.htm
 

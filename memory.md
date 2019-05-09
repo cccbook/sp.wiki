@@ -35,11 +35,15 @@ Heap
 * https://en.cppreference.com/w/c/memory/malloc
 * https://www.tutorialspoint.com/operating_system/os_memory_management.htm
 
-## 垃圾收集 Garbage Collection
-
-比較 C 與其他語言
+## 比較 C 與其他語言
 
 malloc vs. Garbage Collection
+
+* 自行釋放: malloc + free
+    * C/C++
+* 垃圾收集: Garbage Collection
+    * C#, Java, JavaScript,  
+
 
 ## 垃圾蒐集算法
 

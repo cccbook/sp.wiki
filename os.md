@@ -2,7 +2,7 @@
 
 * [ccc: Linux 作業系統核心](http://ccckmit.wikidot.com/lk:main)
 
-## 概念
+## OS 概念
 
 * https://www.tutorialspoint.com/operating_system/index.htm
     * https://www.tutorialspoint.com/operating_system/os_properties.htm

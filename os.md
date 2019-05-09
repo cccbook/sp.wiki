@@ -3,6 +3,14 @@
 * [ccc: Linux 作業系統核心](http://ccckmit.wikidot.com/lk:main)
 
 ## 概念
+
+* https://www.tutorialspoint.com/operating_system/index.htm
+    * https://www.tutorialspoint.com/operating_system/os_properties.htm
+    * https://www.tutorialspoint.com/operating_system/os_processes.htm
+    * https://www.tutorialspoint.com/operating_system/os_process_scheduling_algorithms.htm
+    * https://www.tutorialspoint.com/operating_system/os_multi_threading.htm
+    * https://www.tutorialspoint.com/operating_system/os_virtual_memory.htm
+    * https://www.tutorialspoint.com/operating_system/os_io_hardware.htm
 * [啟動程式 (BootLoader)](bootLoader)
 * [線程 (Thread)](thread)
 * [行程 (Process)](process)

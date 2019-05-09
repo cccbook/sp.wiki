@@ -1,17 +1,8 @@
 # 記憶體配置
 
-## 執行環境的概念
-
-* https://www.tutorialspoint.com/operating_system/index.htm
-    * https://www.tutorialspoint.com/operating_system/os_properties.htm
-    * https://www.tutorialspoint.com/operating_system/os_processes.htm
-    * https://www.tutorialspoint.com/operating_system/os_process_scheduling_algorithms.htm
-    * https://www.tutorialspoint.com/operating_system/os_multi_threading.htm
-    * https://www.tutorialspoint.com/operating_system/os_memory_management.htm
-    * https://www.tutorialspoint.com/operating_system/os_virtual_memory.htm
-    * https://www.tutorialspoint.com/operating_system/os_io_hardware.htm
-
 ## C 的執行環境
+
+* https://www.tutorialspoint.com/operating_system/os_memory_management.htm
 
 ```
 Code

@@ -12,7 +12,7 @@
     * https://www.tutorialspoint.com/operating_system/os_virtual_memory.htm
     * https://www.tutorialspoint.com/operating_system/os_io_hardware.htm
 
-## Linux 實務
+## OS 實務
 
 * [啟動程式 (BootLoader)](bootLoader)
 * [線程 (Thread)](thread)

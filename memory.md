@@ -41,3 +41,10 @@ Heap
 
 malloc vs. Garbage Collection
 
+## 垃圾蒐集算法
+
+* https://www.geeksforgeeks.org/mark-and-sweep-garbage-collection-algorithm/
+* https://plumbr.io/handbook/garbage-collection-algorithms
+
+
+

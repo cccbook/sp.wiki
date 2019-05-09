@@ -31,6 +31,11 @@
   * [第 4 章 機器語言](https://www.csie.ntu.edu.tw/~cyy/courses/introCS/18fall/lectures/handouts/lec08_HackML.pdf)
   * [第 5 章 計算機結構](https://www.csie.ntu.edu.tw/~cyy/courses/introCS/18fall/lectures/handouts/lec09_HackArch.pdf)
 
+## 恐龍書的程式碼與投影片
+
+* http://os-book.com/OS10/index.html
+* https://github.com/greggagne/osc10e
+
 ## 羅習五作業系統
 
 * [作業系統 第 1 章](https://www.slideshare.net/ccckmit/ss-127408812)

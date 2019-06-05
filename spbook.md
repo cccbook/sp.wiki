@@ -1,7 +1,8 @@
 
 ## 系統程式 -- 陳鍾誠
 
-紙本書 -- 由 [《旗標出版社》出版](https://www.flag.com.tw/books/product/F7501)
+紙本書 -- 由《旗標出版社》出版
+* https://www.flag.com.tw/books/product/F7501
 
 電子書 -- 請點選下列連結於 SlideShare 上閱讀！
 

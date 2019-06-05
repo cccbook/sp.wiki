@@ -1,5 +1,9 @@
 
-## 陳鍾誠 -- 系統程式
+## 系統程式 -- 陳鍾誠
+
+紙本書 -- 由《旗標出版社》出版
+
+電子書 -- 請點選下列連結於 SlideShare 上閱讀！
 
 * [系統程式 -- 前言](https://www.slideshare.net/secret/3QoPQ49UHsd8cT)
 * [系統程式 -- 第 1 章 系統軟體 ](https://www.slideshare.net/secret/LAW9LFf69YTLA)

@@ -22,3 +22,7 @@
 [第 11 章 嵌入式系統](https://www.slideshare.net/secret/FDpiXUVhE6wO5f)     | [ppt](https://www.slideshare.net/ccckmit/11-73472934)
 [第 12 章 系統軟體實作](https://www.slideshare.net/secret/uHRJ3ZJBZwSZ8r)   | [ppt](https://www.slideshare.net/ccckmit/12-73472945)
 [附錄](https://www.slideshare.net/secret/1M1pJ3xNDWOlrT)                   | 
+
+## UNIX
+
+* [Advanced Programming in the UNIX® Environment - ZODML](https://zodml.org/sites/default/files/Advanced_Programming_in_the_UNIX_Environment%2C_3rd_Edition.pdf)

@@ -26,3 +26,4 @@
 ## UNIX
 
 * [Advanced Programming in the UNIX® Environment - ZODML](https://zodml.org/sites/default/files/Advanced_Programming_in_the_UNIX_Environment%2C_3rd_Edition.pdf)
+* 羅習五課程教材 -- https://www.dropbox.com/sh/vf200ofnzvub69f/AADkwo1gxCoPhzh_sl5yMWaya?dl=0
